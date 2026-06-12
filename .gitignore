@@ -1,0 +1,25 @@
+# Build outputs
+bin/
+obj/
+
+# Local BepInEx & Game Interop Assemblies (compromised/copyrighted binaries)
+core/
+interop/
+
+# IDE files
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Python scratch / packaging scripts
+script.py
+script_1.py
+
+# Temp / OS files
+*.log
+.DS_Store
+Thumbs.db
+The Last Gas Station - Atalho.lnk
